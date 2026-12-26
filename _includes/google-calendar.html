@@ -1,0 +1,17 @@
+{% if site.google_calendar_id and site.google_calendar_id != "" %}
+{% assign src = site.google_calendar_id | url_encode %}
+<div class="calendar-embed">
+  <iframe title="St John's Photo Club calendar"
+    src="https://calendar.google.com/calendar/embed?src={{ src }}&ctz={{ site.google_calendar_timezone | url_encode }}&mode=MONTH&bgcolor=%23dce1de&showTitle=0&showPrint=0"
+    loading="lazy"></iframe>
+</div>
+<p>
+  <a class="btn btn--primary" href="https://calendar.google.com/calendar/u/0?cid={{ site.google_calendar_id | base64_encode | remove: '=' }}">Add to your Google Calendar</a>
+  <a class="btn" href="https://calendar.google.com/calendar/ical/{{ src }}/public/basic.ics">iCal feed</a>
+</p>
+{% else %}
+<div class="notice--warning">
+  <!-- TODO: set google_calendar_id in _config.yml (see docs/google-calendar.md) -->
+  <p>Calendar not configured yet.</p>
+</div>
+{% endif %}

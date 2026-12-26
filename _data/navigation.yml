@@ -1,0 +1,13 @@
+main:
+  - title: "Home"
+    url: /
+  - title: "About"
+    url: /about/
+  - title: "Calendar"
+    url: /calendar/
+  - title: "Our Members"
+    url: /members/
+  - title: "Join"
+    url: /join/
+  - title: "Donations"
+    url: /donations/

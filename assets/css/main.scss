@@ -1,0 +1,22 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+.page__footer { color: $stj-mist; }
+.page__footer a, .page__footer-follow a { color: $stj-sage; }
+.masthead { border-bottom: 3px solid $stj-green; background: $stj-mist; }
+.btn--primary { background: $stj-teal; }
+.btn--primary:hover { background: $stj-green; color: $stj-ink; }
+
+.swatch-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1rem; }
+.swatch { border: 1px solid $stj-ink; border-radius: 4px; overflow: hidden; }
+.swatch__color { height: 5rem; }
+.swatch__meta { padding: 0.5rem; background: #fff; font-size: 0.85em; }
+
+.calendar-embed { position: relative; padding-bottom: 75%; height: 0; overflow: hidden; }
+.calendar-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }

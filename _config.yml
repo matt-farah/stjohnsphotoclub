@@ -1,0 +1,51 @@
+theme: minimal-mistakes-jekyll
+minimal_mistakes_skin: "stjohns"
+
+title: "St John's Photo Club"
+description: ""
+url: "https://stjohnsphotoclub.com"
+baseurl: ""
+locale: "en-US"
+repository: ""
+
+# Google Calendar (see docs/google-calendar.md). Leave blank until ready.
+google_calendar_id: ""
+google_calendar_timezone: "America/New_York"
+
+search: false
+words_per_minute: 200
+
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-include-cache
+
+include:
+  - _pages
+
+exclude:
+  - README.md
+  - docs/
+  - vendor/
+  - Gemfile
+  - Gemfile.lock
+
+footer:
+  links:
+    - label: "Style guide"
+      icon: "fas fa-palette"
+      url: "/style-guide/"
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: false
+      sidebar: false
+  - scope:
+      path: "index.md"
+    values:
+      layout: splash

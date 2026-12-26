@@ -1,0 +1,25 @@
+/* St John's Photo Club skin. Palette documented in docs/color-palette.md */
+$stj-ink:    #1f2421;
+$stj-teal:   #216869;
+$stj-green:  #49a078;
+$stj-sage:   #9cc5a1;
+$stj-mist:   #dce1de;
+
+$background-color: $stj-mist !default;
+$text-color: $stj-ink !default;
+$muted-text-color: #4a524d !default;
+$primary-color: $stj-teal !default;
+$border-color: $stj-sage !default;
+$code-background-color: lighten($stj-mist, 3%) !default;
+$code-background-color-dark: $stj-sage !default;
+$form-background-color: lighten($stj-mist, 3%) !default;
+$footer-background-color: $stj-ink !default;
+$link-color: $stj-teal !default;
+$link-color-hover: darken($stj-teal, 10%) !default;
+$link-color-visited: darken($stj-teal, 5%) !default;
+$masthead-link-color: $stj-ink !default;
+$masthead-link-color-hover: $stj-teal !default;
+$navicon-link-color-hover: $stj-sage !default;
+$notice-color: $stj-ink !default;
+$info-color: $stj-teal !default;
+$success-color: $stj-green !default;
