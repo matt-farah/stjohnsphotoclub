@@ -9,11 +9,13 @@ locale: "en-US"
 repository: ""
 
 # Google Calendar (see docs/google-calendar.md). Leave blank until ready.
-google_calendar_id: ""
-google_calendar_timezone: "America/New_York"
+google_calendar_id: "23d5f2a2fcbd4949312b7a6ba2f56f46cb483e3a7d07e47f58da7d1421d58266@group.calendar.google.com"
 
 search: false
 words_per_minute: 200
+
+paginate: 10
+paginate_path: /blog/page:num/
 
 plugins:
   - jekyll-paginate
@@ -30,12 +32,6 @@ exclude:
   - vendor/
   - Gemfile
   - Gemfile.lock
-
-footer:
-  links:
-    - label: "Style guide"
-      icon: "fas fa-palette"
-      url: "/style-guide/"
 
 defaults:
   - scope:

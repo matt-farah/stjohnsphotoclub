@@ -7,6 +7,8 @@ main:
     url: /calendar/
   - title: "Our Members"
     url: /members/
+  - title: "Blog"
+    url: /blog/
   - title: "Join"
     url: /join/
   - title: "Donations"
